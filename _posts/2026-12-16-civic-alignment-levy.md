@@ -5,6 +5,9 @@ standfirst: "A leaked syllabus promises colonial hopscotch and the Question Time
 description: "A leaked syllabus promises colonial hopscotch and the Question Time Nod, though the Department for Education says it is a 40-minute assembly on online safety."
 category: Woke Watch
 author: Our Education Correspondent
+image: /assets/images/two-dinosaurs.jpg
+image_alt: "Rows of primary school children seen from behind, some holding toy dinosaurs, as a teacher points to a whiteboard reading 'Two Dinosaurs Is Enough'."
+image_position: "50% 20%"
 ---
 
 Households across England face a mandatory £420 "Youth Civic Alignment Levy" from next September to fund a compulsory school subject designed to standardise progressive thought among minors, according to Reform UK spokesman Gavin Bacon, who says he has seen a leaked syllabus.
