@@ -12,7 +12,7 @@ image_position: "50% 20%"
 
 Households across England face a mandatory £420 "Youth Civic Alignment Levy" from next September to fund a compulsory school subject designed to standardise progressive thought among minors, according to Reform UK spokesman Gavin Bacon, who says he has seen a leaked syllabus.
 
-The charge would be billed alongside council tax to every address, with or without children or a television. It would pay for Civic Duty, five hours a week of curated BBC programming for all pupils aged five to eighteen, with History, Geography and Mathematics scaled back to make room and Ofsted empowered to inspect schools for "sufficient ideological enthusiasm".
+The charge would be billed alongside council tax to every address, with or without children or a television. It would pay for Civic Duty, five hours a week of curated BBC programming for all pupils aged five to eighteen, with History, Geography and Mathematics scaled back and Ofsted empowered to inspect schools for "sufficient ideological enthusiasm".
 
 "They've already had the front room, and now they want double maths," said Bacon. "I have read as much of this document as I needed to, which was the front page."
 
@@ -23,6 +23,6 @@ According to the syllabus, highlights include:
 * **Key Stage 3: Performative Empathy in the Canteen.** Teenagers learn to apologise for systemic privilege before asking for extra gravy.
 * **Sixth Form: The Question Time Nod.** Physical conditioning to help students nod solemnly whenever an adult mentions "systemic failure" or "underfunded local authorities."
 
-Parents who withdraw their children would face a £1,000 fine, unless they attend four climate protests a term or change their child's middle name to Guardian. Playground Harmony Wardens will be on patrol each lunchtime, confiscating ham sandwiches, any milk not made from oats and listening for traces of mild patriotism.
+Parents who withdraw their children would face a £1,000 fine, unless they attend four climate protests a year or change their child's middle name to Guardian. Playground Harmony Wardens will be on patrol each lunchtime, confiscating ham sandwiches, any milk not made from oats and listening for traces of mild patriotism.
 
 A foreword attributed to Dame Evelyn Vance, explains the thinking. "For decades, the licence fee merely funded the broadcast of correct viewpoints into family living rooms," it reads. "Unfortunately, parents retained the dangerous ability to change the channel, turn off the telly, or offer counter-arguments over dinner. This levy closes that loophole by making the classroom a mandatory extension of Broadcasting House."
