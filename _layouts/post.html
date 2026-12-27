@@ -19,13 +19,28 @@ layout: default
     <div style="border-top:2px solid #D0C8BE;margin-top:36px;padding-top:14px;font-family:'Barlow Condensed',sans-serif;font-size:12px;color:var(--mid-grey);font-style:italic;line-height:1.6;">{{ page.footnote }}</div>
     {% endif %}
     <div style="background:white;border:1px solid #D0C8BE;border-top:3px solid var(--navy);padding:20px;margin-top:40px;">
-      <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--mid-grey);margin-bottom:14px;">More Stories</div>
-      {% for post in site.posts limit:4 %}{% unless post.url == page.url %}
+      <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--mid-grey);margin-bottom:14px;">Related Stories</div>
+      {% comment %}Start from the next story down and wrap round, so older stories get links too.{% endcomment %}
+      {% assign same = site.posts | where: "category", page.category %}
+      {% assign same_pos = 0 %}
+      {% for p in same %}{% if p.url == page.url %}{% assign same_pos = forloop.index %}{% endif %}{% endfor %}
+      {% assign same_before = same_pos | minus: 1 | at_least: 0 %}
+      {% assign all_pos = 0 %}
+      {% for p in site.posts %}{% if p.url == page.url %}{% assign all_pos = forloop.index %}{% endif %}{% endfor %}
+      {% assign all_before = all_pos | minus: 1 | at_least: 0 %}
+      {% assign picks = "" %}
+      {% assign count = 0 %}
+      {% for p in same offset:same_pos %}{% if count < 3 and p.url != page.url %}{% assign picks = picks | append: p.url | append: "|" %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
+      {% for p in same limit:same_before %}{% if count < 3 and p.url != page.url %}{% assign picks = picks | append: p.url | append: "|" %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
+      {% for p in site.posts offset:all_pos %}{% if count < 4 and p.category != page.category %}{% assign picks = picks | append: p.url | append: "|" %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
+      {% for p in site.posts limit:all_before %}{% if count < 4 and p.category != page.category %}{% assign picks = picks | append: p.url | append: "|" %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
+      {% assign related_urls = picks | split: "|" %}
+      {% for url in related_urls %}{% assign post = site.posts | where: "url", url | first %}
       <div style="padding:10px 0;border-bottom:1px solid #D0C8BE;">
         <div style="font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);margin-bottom:3px;">{{ post.category }}</div>
         <a href="{{ post.url }}" style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;color:var(--navy);text-decoration:none;">{{ post.title }}</a>
       </div>
-      {% endunless %}{% endfor %}
+      {% endfor %}
     </div>
   </div>
 </div>
