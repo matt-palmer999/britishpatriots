@@ -5,6 +5,10 @@ standfirst: "Lord Diddling says any move towards democracy must be taken careful
 description: "Lord Diddling says any move towards democracy must be taken carefully, deliberately and, ideally, after his lifetime."
 category: Politics
 author: Our Westminster Correspondent
+image: /assets/images/lord-custard.jpg
+image_alt: "An elderly peer in red and ermine robes looks affronted in a school canteen as a dinner lady ladles custard onto his pudding, with children queuing behind him."
+image_height: 300px
+image_position: "50% 30%"
 ---
 
 A peer who entered Parliament on the strength of being his father's eldest son has said he is "shocked and slightly appalled" that plans to reform the House of Lords were announced without first asking anybody.
