@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Peer Who Inherited Seat From Grandfather 'Appalled' Public Was Not Consulted, Calls 115 Years 'Frankly Rushed'"
+title: "Peer Who Inherited Seat From Grandfather 'Appalled' Public Was Not Consulted, Calls 115 Year Deliberation 'A Bit Rushed'"
 standfirst: "Lord Diddling says any move towards democracy must be taken carefully, deliberately and, ideally, after his lifetime."
 description: "Lord Diddling says any move towards democracy must be taken carefully, deliberately and, ideally, after his lifetime."
 category: Politics
