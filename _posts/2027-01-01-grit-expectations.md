@@ -5,6 +5,10 @@ standfirst: "Rail services are cancelled, hummus has run out and Surrey's only g
 description: "Rail services are cancelled, hummus has run out and Surrey's only gritting lorry is limited to second gear."
 category: Politics
 author: Our Weather Correspondent
+image: /assets/images/grit-expectations.jpg
+image_alt: "A council official in a hi-vis jacket holds a mug beside a yellow gritting lorry named Grit Expectations, next to a tiny patch of slush and a traffic cone, as a woman carries toilet rolls to her car."
+image_height: 340px
+image_position: "50% 65%"
 ---
 
 Millions of Britons were urged to cancel all non-essential travel and begin making peace with their gods this morning, after the Met Office upgraded a mild winter drizzle to a "Category 4 Arctic Inconvenience."
