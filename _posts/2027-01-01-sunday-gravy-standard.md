@@ -5,6 +5,10 @@ standfirst: "Leaked documents suggest anything thick enough to stand a fork in m
 description: "Leaked documents suggest anything thick enough to stand a fork in must be reclassified as a 'structural savoury glaze.'"
 category: EU Madness
 author: Our Westminster Correspondent
+image: /assets/images/gravy-inspector.jpg
+image_alt: "An inspector in a hi-vis tabard measures the gravy on a roast dinner with callipers, a fork standing upright beside it, as a diner clutches a gravy boat and a landlady looks on from the bar."
+image_height: 400px
+image_position: "50% 45%"
 ---
 
 Britain's beloved Sunday roast has been plunged into regulatory chaos after leaked documents revealed that gravy viscosity will be strictly policed under the government's new alignment pact with Brussels.
